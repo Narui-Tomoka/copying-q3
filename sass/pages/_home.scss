@@ -17,24 +17,12 @@
   }
 }
 
-.main {
-  padding-bottom: 80px;
-  &__container {
-    margin: 0 auto 60px;
-    display: flex;
-    align-items: center;
-    @include mix.mq(sp) {
-      flex-direction: column;
-    }
-    &:nth-child(2n) {
-      flex-direction: row-reverse;
-      @include mix.mq(sp) {
-        flex-direction: column;
-      }
-    }
-    &:last-child {
-      margin-bottom: 0;
-    }
+.concept {
+  margin: 0 auto 60px;
+  display: flex;
+  align-items: center;
+  @include mix.mq(sp) {
+    flex-direction: column;
   }
   &__img {
     @include mix.container-layout;
@@ -61,5 +49,39 @@
   &__secondary-subtitle {
     margin-bottom: 20px;
     font-size: 1.1rem;
+  }
+}
+
+.work {
+  padding-bottom: 80px;
+  @extend .concept;
+  flex-direction: row-reverse;
+  margin-bottom: 0;
+  @include mix.mq(sp) {
+    flex-direction: column;
+  }
+  &__img {
+    aspect-ratio: 1 / 1; // 旧ブラウザ対応する場合はpaddingで表示領域確保
+    background: url(../img/800x800.png) center/cover;
+    @include mix.container-layout;
+    @include mix.mq(sp) {
+      width: 96%;
+      max-width: 768px;
+      margin-bottom: 10px;
+    }
+  }
+  &__description {
+    @extend .concept__description;
+    @include mix.mq(sp) {
+      width: 96%;
+      max-width: 768px;
+      padding: 0;
+    }
+  }
+  &__subtitle {
+    @extend .concept__subtitle;
+  }
+  &__secondary-subtitle {
+    @extend .concept__secondary-subtitle;
   }
 }

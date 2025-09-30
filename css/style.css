@@ -1,4 +1,3 @@
-/* 使用した命名規則は「BEM」です */
 @charset "UTF-8";
 html {
   box-sizing: border-box;
@@ -40,8 +39,7 @@ li {
   justify-content: space-between;
 }
 .footer__text {
-  font-family: "ヒラギノ角ゴ Pro W3", "Hiragino Kaku Gothic Pro", "メイリオ",
-    Meiryo, "MS PGothic", sans-serif;
+  font-family: "ヒラギノ角ゴ Pro W3", "Hiragino Kaku Gothic Pro", "メイリオ", Meiryo, "MS PGothic", sans-serif;
 }
 
 .header {
@@ -56,8 +54,7 @@ li {
   margin-right: 2rem;
 }
 .header__title--link {
-  font-family: "ヒラギノ角ゴ Pro W3", "Hiragino Kaku Gothic Pro", "メイリオ",
-    Meiryo, "MS PGothic", sans-serif;
+  font-family: "ヒラギノ角ゴ Pro W3", "Hiragino Kaku Gothic Pro", "メイリオ", Meiryo, "MS PGothic", sans-serif;
 }
 .header__menu-list {
   display: flex;
@@ -87,59 +84,76 @@ li {
   background: url(../img/1920x800.png) center/cover;
 }
 
-.main {
-  padding-bottom: 80px;
-}
-.main__container {
+.concept, .work {
   margin: 0 auto 60px;
   display: flex;
   align-items: center;
 }
 @media screen and (max-width: 768px) {
-  .main__container {
+  .concept, .work {
     flex-direction: column;
   }
 }
-.main__container:nth-child(2n) {
-  flex-direction: row-reverse;
-}
-@media screen and (max-width: 768px) {
-  .main__container:nth-child(2n) {
-    flex-direction: column;
-  }
-}
-.main__container:last-child {
-  margin-bottom: 0;
-}
-.main__img {
+.concept__img {
   width: 50%;
   max-width: 500px;
   aspect-ratio: 1/1;
   background: url(../img/800x800.png) center/cover;
 }
 @media screen and (max-width: 768px) {
-  .main__img {
+  .concept__img {
     width: 96%;
     max-width: 768px;
     margin-bottom: 10px;
   }
 }
-.main__description {
+.concept__description, .work__description {
   width: 50%;
   max-width: 500px;
   padding: 0 70px;
 }
 @media screen and (max-width: 768px) {
-  .main__description {
+  .concept__description, .work__description {
     width: 96%;
     max-width: 768px;
     padding: 0;
   }
 }
-.main__subtitle {
+.concept__subtitle, .work__subtitle {
   font-size: 1.4rem;
 }
-.main__secondary-subtitle {
+.concept__secondary-subtitle, .work__secondary-subtitle {
   margin-bottom: 20px;
   font-size: 1.1rem;
+}
+
+.work {
+  padding-bottom: 80px;
+  flex-direction: row-reverse;
+  margin-bottom: 0;
+}
+@media screen and (max-width: 768px) {
+  .work {
+    flex-direction: column;
+  }
+}
+.work__img {
+  aspect-ratio: 1/1;
+  background: url(../img/800x800.png) center/cover;
+  width: 50%;
+  max-width: 500px;
+}
+@media screen and (max-width: 768px) {
+  .work__img {
+    width: 96%;
+    max-width: 768px;
+    margin-bottom: 10px;
+  }
+}
+@media screen and (max-width: 768px) {
+  .work__description {
+    width: 96%;
+    max-width: 768px;
+    padding: 0;
+  }
 }
