@@ -1,0 +1,145 @@
+/* 使用した命名規則は「BEM」です */
+@charset "UTF-8";
+html {
+  box-sizing: border-box;
+  font-size: 16px;
+}
+
+*,
+::before,
+::after {
+  font-family: "Crimson Text";
+  font-weight: 300;
+  padding: 0;
+  margin: 0;
+  box-sizing: inherit;
+  background-repeat: no-repeat;
+  color: #2a140b;
+}
+
+a {
+  text-decoration: none;
+}
+
+li {
+  list-style: none;
+}
+
+.inner {
+  max-width: 1000px;
+  width: 96%;
+  padding: 0 10px;
+  margin: 0 auto;
+}
+
+.footer {
+  padding-bottom: 20px;
+}
+.footer__list {
+  display: flex;
+  justify-content: space-between;
+}
+.footer__text {
+  font-family: "ヒラギノ角ゴ Pro W3", "Hiragino Kaku Gothic Pro", "メイリオ",
+    Meiryo, "MS PGothic", sans-serif;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  padding-bottom: 20px;
+  width: 91%;
+  margin: 0 auto;
+}
+.header__title {
+  font-size: 1rem;
+  margin-right: 2rem;
+}
+.header__title--link {
+  font-family: "ヒラギノ角ゴ Pro W3", "Hiragino Kaku Gothic Pro", "メイリオ",
+    Meiryo, "MS PGothic", sans-serif;
+}
+.header__menu-list {
+  display: flex;
+}
+.header__menu-item {
+  font-size: 0.85rem;
+  margin-right: 1.5rem;
+}
+.header__menu-item:last-child {
+  margin-right: 0;
+}
+
+.hero {
+  padding-top: 4%;
+  padding-bottom: 20px;
+  width: 91%;
+  margin: 0 auto;
+}
+@media screen and (max-width: 768px) {
+  .hero {
+    padding-top: 0;
+    width: 100%;
+  }
+}
+.hero__img {
+  aspect-ratio: 16/8;
+  background: url(../img/1920x800.png) center/cover;
+}
+
+.main {
+  padding-bottom: 80px;
+}
+.main__container {
+  margin: 0 auto 60px;
+  display: flex;
+  align-items: center;
+}
+@media screen and (max-width: 768px) {
+  .main__container {
+    flex-direction: column;
+  }
+}
+.main__container:nth-child(2n) {
+  flex-direction: row-reverse;
+}
+@media screen and (max-width: 768px) {
+  .main__container:nth-child(2n) {
+    flex-direction: column;
+  }
+}
+.main__container:last-child {
+  margin-bottom: 0;
+}
+.main__img {
+  width: 50%;
+  max-width: 500px;
+  aspect-ratio: 1/1;
+  background: url(../img/800x800.png) center/cover;
+}
+@media screen and (max-width: 768px) {
+  .main__img {
+    width: 96%;
+    max-width: 768px;
+    margin-bottom: 10px;
+  }
+}
+.main__description {
+  width: 50%;
+  max-width: 500px;
+  padding: 0 70px;
+}
+@media screen and (max-width: 768px) {
+  .main__description {
+    width: 96%;
+    max-width: 768px;
+    padding: 0;
+  }
+}
+.main__subtitle {
+  font-size: 1.4rem;
+}
+.main__secondary-subtitle {
+  margin-bottom: 20px;
+  font-size: 1.1rem;
+}

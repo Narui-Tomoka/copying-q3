@@ -1,0 +1,13 @@
+@use "sass:map";
+@use "./variables" as vars;
+
+@mixin container-layout {
+  width: 50%;
+  max-width: 500px;
+}
+
+@mixin mq($breakpoint) {
+  @media #{map.get(vars.$breakpoints,$breakpoint)} {
+    @content;
+  }
+}

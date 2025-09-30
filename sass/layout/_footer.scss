@@ -1,0 +1,12 @@
+@use "../base/variables" as vars;
+
+.footer {
+  padding-bottom: 20px;
+  &__list {
+    display: flex;
+    justify-content: space-between;
+  }
+  &__text {
+    font-family: vars.$sub-font;
+  }
+}

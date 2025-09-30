@@ -1,0 +1,26 @@
+@use "../base/variables" as vars;
+
+.header {
+  display: flex;
+  align-items: center;
+  padding-bottom: 20px;
+  width: vars.$wrap-width;
+  margin: 0 auto;
+  &__title {
+    font-size: 1rem;
+    margin-right: 2rem;
+    &--link {
+      font-family: vars.$sub-font;
+    }
+  }
+  &__menu-list {
+    display: flex;
+  }
+  &__menu-item {
+    font-size: 0.85rem;
+    margin-right: 1.5rem;
+    &:last-child {
+      margin-right: 0;
+    }
+  }
+}
